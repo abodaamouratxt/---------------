@@ -1,0 +1,152 @@
+/* إعدادات أساسية */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #010258b2;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  direction: rtl;
+}
+
+/* تقسيم الصفحة */
+#gameWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* صندوق معلومات اللاعب + لوحة المتصدرين */
+#playerStats,
+#highScoresScreen {
+  width: 200px;
+  background: #fff3f3;
+  border: 2px solid #ff4c4c;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+#playerInput {
+  margin-bottom: 15px;
+}
+
+#playerInput input {
+  padding: 5px;
+  width: 150px;
+}
+
+#playerInput button {
+  margin-top: 5px;
+  padding: 5px 10px;
+  background: #ff4c4c;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+#playerInput button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+#gameInfo p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+/* منطقة اللعبة */
+#gameArea {
+  position: relative;
+  width: 600px;
+  height: 500px;
+  border: 2px solid #333;
+  background-color: #a8e6cf;
+  overflow: hidden;
+}
+
+/* السلة */
+#basket {
+  position: absolute;
+  bottom: 0;
+  left: 270px;
+  width: 80px;
+  height: 40px;
+  background: linear-gradient(to top, #8B4513, #CD853F);
+  border-radius: 20px 20px 10px 10px;
+  border: 2px solid #654321;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+/* التفاح الأحمر */
+.apple {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background: radial-gradient(circle at 10px 10px, #FF4C4C, #B22222);
+  border-radius: 50%;
+  border: 1px solid #800000;
+  box-shadow: inset -2px -2px 4px rgba(0,0,0,0.2), 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* ساق التفاحة */
+.apple::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: 12px;
+  width: 4px;
+  height: 6px;
+  background-color: #8B4513;
+  border-radius: 2px;
+}
+
+/* ورقة التفاحة */
+.apple::after {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 7px;
+  width: 10px;
+  height: 6px;
+  background-color: #228B22;
+  border-radius: 4px 4px 0 0;
+  transform: rotate(-30deg);
+}
+
+/* التفاح الأسود */
+.apple.black {
+  background: radial-gradient(circle at 10px 10px, #444, #000);
+  border: 1px solid #222;
+}
+
+.apple.black::before {
+  background-color: #333;
+}
+
+.apple.black::after {
+  background-color: #555;
+}
+
+/* شاشة النهاية */
+#gameOverScreen,
+#pauseScreen {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px;
+  padding: 20px;
+  background-color: rgba(255, 0, 0, 0.95);
+  border: 2px solid #000000;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #000000;
+  text-align: center;
+  z-index: 10;
+}
+
+/* إخفاء العناصر */
+.hidden {
+  display: none;
+}

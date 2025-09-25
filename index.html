@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لعبة صيد التفاح</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gameWrapper">
+    
+    <!-- معلومات اللاعب -->
+    <div id="playerStats">
+      <div id="playerInput">
+        <label>ادخل اسمك: </label>
+        <input type="text" id="playerName" placeholder="اسمك">
+        <button id="startBtn">ابدأ اللعبة</button>
+        <button id="pauseBtn" disabled>إيقاف</button>
+      </div>
+      <div id="gameInfo">
+        <p>اللاعب: <span id="displayName"></span></p>
+        <p>النقاط: <span id="score">0</span></p>
+        <p id="livesDisplay">الفرص المتبقية: 3</p>
+      </div>
+    </div>
+
+    <!-- منطقة اللعبة -->
+    <div id="gameArea">
+      <div id="basket"></div>
+
+      <!-- شاشة التوقف -->
+      <div id="pauseScreen" class="hidden">
+        <h2>⏸ اللعبة متوقفة</h2>
+        <p>اضغط متابعة لإكمال اللعب</p>
+      </div>
+
+      <!-- شاشة النهاية -->
+      <div id="gameOverScreen" class="hidden">
+        <h2>انتهت اللعبة!</h2>
+        <p>اللاعب: <span id="finalName"></span></p>
+        <p>مجموع نقاطك: <span id="finalScore">0</span></p>
+        <button id="restartBtn">إعادة اللعب</button>
+      </div>
+    </div>
+    
+  </div>
+
+  <!-- زر فتح لوحة المتصدرين -->
+  <button id="toggleScoresBtn" style="position: fixed; top: 20px; right: 20px; z-index: 100;">لوحة المتصدرين</button>
+
+  <!-- نافذة لوحة المتصدرين -->
+  <div id="highScoresScreen" class="hidden">
+    <button id="closeScoresBtn">✖ إغلاق</button>
+    <h2>لوحة المتصدرين</h2>
+    <ol id="highScoresList"></ol>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
